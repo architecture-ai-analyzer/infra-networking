@@ -13,7 +13,7 @@ variable "environment" {
 variable "project_name" {
   description = "Project name for resource naming"
   type        = string
-  default     = "challengeone"
+  default     = "ia-arch-analyzer"
 }
 
 variable "vpc_cidr" {
